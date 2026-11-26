@@ -1,0 +1,15 @@
+# Trailblazer
+
+> Trailblazer connects first-generation high school students with peer college advisors: current college students and recent grads who were first-gen themselves. Sessions are 60 minutes, one-on-one, over Google Meet.
+
+## Pages
+- [Home](https://welcome.trailblazergo.com/)
+- [High school students](https://welcome.trailblazergo.com/high-school-students/)
+- [Partner with us](https://welcome.trailblazergo.com/partner-with-us/)
+- [Apply to mentor](https://welcome.trailblazergo.com/apply-to-mentor/)
+- [About](https://welcome.trailblazergo.com/about/)
+- [Terms of Service](https://welcome.trailblazergo.com/terms-of-service/)
+- [Privacy Policy](https://welcome.trailblazergo.com/privacy-policy/)
+
+## Contact
+contact@trailblazergo.com
