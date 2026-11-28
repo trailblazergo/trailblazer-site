@@ -593,3 +593,5 @@ header .btn.dk:hover,.nav .btn.dk:hover{background:var(--green);color:#fff;borde
 /* auth v3: straight Sign up, aligned with Log in */
 .auth .btn.signup{transform:none}
 .auth .btn.signup:hover{transform:translateY(-2px)}
+
+.ftr .mid>a+a{margin-top:6px}
